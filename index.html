@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project Design Considerations and Implementation Guidelines</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Project Design Considerations and Implementation Guidelines</h1>
+      <p class="subtitle">Clear guidance for team setup, development workflow, collaboration, security, tracking, and evaluation.</p>
+      <nav class="site-nav" aria-label="Page">
+        <ul>
+          <li><a href="#design-considerations">Design Considerations</a></li>
+          <li><a href="#implementation-guidelines">Implementation Guidelines</a></li>
+        </ul>
+      </nav>
+      <div class="actions">
+        <button id="expandAll" type="button" class="btn">Expand all</button>
+        <button id="collapseAll" type="button" class="btn btn-secondary">Collapse all</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="design-considerations" class="content-section" aria-labelledby="design-considerations-heading">
+      <h2 id="design-considerations-heading">Design Considerations</h2>
+
+      <details class="item" open>
+        <summary><span class="item-title">1. Team Composition</span></summary>
+        <ul>
+          <li>Teams (PoDs) consist of 5 members, each responsible for implementing a specific module.</li>
+          <li>Each member handles both frontend and backend development for their assigned module.</li>
+          <li>A PoD Leader is designated to manage communication and coordination with stakeholders.</li>
+        </ul>
+      </details>
+
+      <details class="item">
+        <summary><span class="item-title">2. Agile Methodology</span></summary>
+        <ul>
+          <li>Follow Agile development to promote iterative progress and regular feedback.</li>
+          <li>Maintain a Product Backlog for overall requirements and a Sprint Backlog for sprint-specific tasks.</li>
+        </ul>
+      </details>
+
+      <details class="item">
+        <summary><span class="item-title">3. Collaboration and Code Management</span></summary>
+        <ul>
+          <li>Use a private GitHub repository for code storage and collaboration.</li>
+          <li>Enforce version control best practices like branching and peer-reviewed pull requests.</li>
+        </ul>
+      </details>
+
+      <details class="item">
+        <summary><span class="item-title">4. Security and Compliance</span></summary>
+        <ul>
+          <li>Ensure no organization-specific or sensitive data is uploaded to the repository.</li>
+          <li>Educate teams about organizational security policies to prevent violations.</li>
+        </ul>
+      </details>
+
+      <details class="item">
+        <summary><span class="item-title">5. Evaluation</span></summary>
+        <ul>
+          <li>Conduct an interim evaluation to review individual progress and module-level completion.</li>
+          <li>The final evaluation assesses the fully integrated system for functionality, adherence to design principles, and team collaboration.</li>
+        </ul>
+      </details>
+
+      <details class="item">
+        <summary><span class="item-title">6. Progress Tracking</span></summary>
+        <ul>
+          <li>Batch Admins monitor development progress using a tracker.</li>
+          <li>Include fields for module status, blockers, and milestones to ensure accountability.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="implementation-guidelines" class="content-section" aria-labelledby="implementation-guidelines-heading">
+      <h2 id="implementation-guidelines-heading">Implementation Guidelines</h2>
+
+      <details class="item" open>
+        <summary><span class="item-title">1. Team Formation and Role Assignment</span></summary>
+        <ul>
+          <li>Teams (PoDs) are formed with 5 members.</li>
+          <li>Assign one module per member, and appoint a PoD Leader for coordination and communication.</li>
+        </ul>
+      </details>
+
+      <details class="item">
+        <summary><span class="item-title">2. Module Development</span></summary>
+        <ul>
+          <li>Each module adheres to MVC architecture for separation of concerns and scalability.</li>
+          <li>Developers implement both:</li>
+          <ul>
+            <li><strong>Frontend:</strong> User interface and interaction.</li>
+            <li><strong>Backend:</strong> Business logic, database integration, and APIs.</li>
+          </ul>
+        </ul>
+      </details>
+
+      <details class="item">
+        <summary><span class="item-title">3. Agile Workflow</span></summary>
+        <ul>
+          <li>Conduct sprint planning to divide tasks into smaller, manageable units.</li>
+          <li>Hold daily stand-ups to discuss progress and blockers.</li>
+          <li>Conclude each sprint with a sprint review and retrospective.</li>
+        </ul>
+      </details>
+
+      <details class="item">
+        <summary><span class="item-title">4. GitHub Repository Management</span></summary>
+        <ul>
+          <li>The PoD Leader creates and configures the private GitHub repository.</li>
+          <li>Use branching strategies such as <code>main</code>, <code>feature/module-name</code>, and <code>hotfix</code>.</li>
+          <li>Implement peer review for pull requests to ensure code quality.</li>
+        </ul>
+      </details>
+
+      <details class="item">
+        <summary><span class="item-title">5. Collaboration Tools</span></summary>
+        <ul>
+          <li>Use Microsoft Teams for team communication.</li>
+          <li>Schedule regular sync-ups with the Technical Trainer, Cohort Mentor, and Batch Admin for guidance.</li>
+        </ul>
+      </details>
+
+      <details class="item">
+        <summary><span class="item-title">6. Development Milestones</span></summary>
+        <ul>
+          <li><strong>Interim Milestones:</strong></li>
+          <ul>
+            <li>Initial module design and implementation of basic features.</li>
+          </ul>
+          <li><strong>Final Milestones:</strong></li>
+          <ul>
+            <li>Complete system integration and end-to-end testing.</li>
+          </ul>
+        </ul>
+      </details>
+
+      <details class="item">
+        <summary><span class="item-title">7. Evaluation Process</span></summary>
+        <ul>
+          <li><strong>Interim Evaluation:</strong> Focuses on individual module design, code quality, and basic functionality.</li>
+          <li><strong>Final Evaluation:</strong> Assesses the integrated system, overall functionality, and team collaboration.</li>
+        </ul>
+      </details>
+
+      <details class="item">
+        <summary><span class="item-title">8. Security Compliance</span></summary>
+        <ul>
+          <li>Repositories must not contain any sensitive or organizational-specific data.</li>
+          <li>Violations should be reported and resolved promptly.</li>
+        </ul>
+      </details>
+
+      <details class="item">
+        <summary><span class="item-title">9. Tracking and Monitoring</span></summary>
+        <ul>
+          <li>Batch Admins maintain a detailed tracker with fields like module progress, blockers, and completion status.</li>
+          <li>Progress is reviewed at regular intervals to identify gaps early.</li>
+        </ul>
+      </details>
+
+      <details class="item">
+        <summary><span class="item-title">10. Testing and Integration</span></summary>
+        <ul>
+          <li>Perform unit testing during module development.</li>
+          <li>Conduct integration testing to validate inter-module interactions.</li>
+          <li>Address edge cases and functional gaps during the testing phase.</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Project Guidelines. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
